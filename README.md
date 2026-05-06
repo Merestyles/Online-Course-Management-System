@@ -16,3 +16,31 @@ This is a simple React-based frontend application for an Online Course Managemen
 - GET /courses → Get all available courses  
 - POST /enroll → Enroll user in a course  
 ## 📂 Project Structure
+ocms-fronte
+│
+├── public/
+│   ├── index.html
+│   └── favicon.ico
+│
+├── src/
+│   ├── components/
+│   │   ├── Login.js
+│   │   ├── CourseList.js
+│   │   ├── CourseItem.js
+│   │   └── Enrollment.js
+│   │
+│   ├── services/
+│   │   └── api.js
+│   │
+│   ├── App.js
+│   ├── index.js
+│   └── App.css
+│
+├── package.json
+└── README.md
+Short explanation:
+* components/ → UI parts like login and course display
+* services/ → API calls (backend connection)
+* App.js → Main app component
+* index.js → Entry point of React app
+* public/ → Static files
