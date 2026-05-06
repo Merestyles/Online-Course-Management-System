@@ -1,0 +1,17 @@
+CREATE TABLE Users (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(100),
+    email VARCHAR(100),
+    password VARCHAR(100)
+);
+
+CREATE TABLE Courses (
+    id SERIAL PRIMARY KEY,
+    title VARCHAR(100)
+);
+
+CREATE TABLE Enrollments (
+    id SERIAL PRIMARY KEY,
+    userId INT,
+    courseId INT
+);
