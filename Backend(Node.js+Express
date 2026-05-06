@@ -1,0 +1,40 @@
+const express = require("express");
+const cors = require("cors");
+
+const app = express();
+
+app.use(cors());
+app.use(express.json());
+
+const courses = [
+  { id: 1, title: "Software Architecture Design" },
+  { id: 2, title: "Database Systems" },
+  { id: 3, title: "Web Development" }
+];
+
+const enrollments = [];
+
+// /login API
+app.post("/login", (req, res) => {
+  res.json({
+    message: "Login Successful"
+  });
+});
+
+// /courses API
+app.get("/courses", (req, res) => {
+  res.json(courses);
+});
+
+// /enroll API
+app.post("/enroll", (req, res) => {
+  enrollments.push(req.body);
+
+  res.json({
+    message: "Enrollment Successful"
+  });
+});
+
+app.listen(5000, () => {
+  console.log("Server running on port 5000");
+});
